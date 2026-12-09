@@ -1,42 +1,44 @@
 # Mandela Atud — Engineering Portfolio
 
-## Professional Overview
+## Overview
 
-I am a Computer Science graduate and an enrolled graduate student in Artificial Intelligence Engineering at the University of Maryland, with an academic background in Environmental Engineering.
+This portfolio documents my academic research, technical projects, and continuous learning across artificial intelligence engineering, software engineering, AI governance, and responsible AI.
 
-This portfolio documents my professional development, practical engineering experience, independent projects, and research across three interconnected disciplines.
+I am a Computer Science graduate with a background in Environmental Engineering and Applied Mathematics, currently enrolled in the Master of Engineering program in Artificial Intelligence Engineering at the University of Maryland.
 
-## 1. Software Engineering
+## Software Engineering
 
-### AFROBUK — Ongoing Proprietary Software Project
+### AFROBUK
 
-An active software development initiative through which I apply structured engineering principles, requirements engineering, technical design, AI-assisted development workflows, and software quality assurance.
-
-- Role: Project Owner
-- Status: Active development
-- Repository: Private
+An ongoing software engineering project exploring structured development methodologies, system design, requirements engineering, AI-assisted development, and software quality assurance.
 
 [View Project Overview](projects/afrobuk.md)
 
-## 2. Artificial Intelligence Engineering
+## Artificial Intelligence Engineering
 
-My AI engineering interests include intelligent systems, agentic AI, AI agent orchestration, machine learning, and practical applications of artificial intelligence.
+Areas of academic and technical interest include:
 
-Independent projects and technical demonstrations will be added as they become available.
+- Machine Learning
+- Intelligent Systems
+- Agentic AI
+- AI Agent Orchestration
+- AI-Assisted Software Development
+- AI Evaluation
 
-## 3. AI Governance and Responsible AI
+Technical projects will be added as they are developed.
 
-My research interests include AI governance frameworks, AI policy, risk management, AI ethics, and the development of trustworthy artificial intelligence systems.
+## AI Governance and Responsible AI
 
-### Research Project
+### A Risk-Based Federal Framework for AI Governance in the United States
 
-A Risk-Based Federal Framework for AI Governance in the United States.
+Undergraduate Computer Science capstone research examining regulatory oversight, risk classification, accountability, transparency, and responsible artificial intelligence development.
 
 ## Professional Mission
 
 To contribute to the development and responsible application of intelligent technologies that improve people's lives, protect the public interest, and expand opportunities for underserved communities.
 
-## Contact
+## GitHub
 
-- [LinkedIn](https://www.linkedin.com/in/mandela-atud-a5abb7295/)
-- [COBRYKZ Software Solutions](https://cobrykz.com)
+[Mandela Atud](https://github.com/mandela237)
+
+[LinkedIn](https://www.linkedin.com/in/mandela-atud/)
